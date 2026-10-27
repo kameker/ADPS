@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="450">
+<rect width="700" height="450" fill="white"/>
+<text x="350" y="25" text-anchor="middle" font-family="arial" font-size="18">нули и полюсы</text>
+<line x1="80" y1="220" x2="620" y2="220" stroke="black"/>
+<line x1="350" y1="45" x2="350" y2="395" stroke="black"/>
+<circle cx="350" cy="220" r="150" fill="none" stroke="gray" stroke-dasharray="5,5"/>
+<circle cx="350" cy="220" r="7" fill="white" stroke="blue" stroke-width="3"/>
+<text x="360" y="210" font-family="arial" font-size="14" fill="blue">2 нуля</text>
+<line x1="404.0" y1="214.0" x2="416.0" y2="226.0" stroke="red" stroke-width="3"/>
+<line x1="404.0" y1="226.0" x2="416.0" y2="214.0" stroke="red" stroke-width="3"/>
+<line x1="464.0" y1="214.0" x2="476.0" y2="226.0" stroke="red" stroke-width="3"/>
+<line x1="464.0" y1="226.0" x2="476.0" y2="214.0" stroke="red" stroke-width="3"/>
+<text x="405" y="245" font-family="arial" font-size="13">0.4</text>
+<text x="465" y="245" font-family="arial" font-size="13">0.8</text>
+<text x="505" y="80" font-family="arial" font-size="13" fill="gray">единичная окружность</text>
+</svg>

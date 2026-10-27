@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="430">
+<rect width="700" height="430" fill="white"/>
+<text x="350" y="25" text-anchor="middle" font-family="arial" font-size="18">каскад: свёртка синий, z-преобразование красный</text>
+<line x1="60" y1="380.00" x2="660" y2="380.00" stroke="black"/>
+<line x1="60" y1="40" x2="60" y2="380" stroke="black"/>
+<line x1="60.00" y1="380.00" x2="60.00" y2="236.25" stroke="blue" stroke-width="2"/>
+<circle cx="60.00" cy="236.25" r="3" fill="blue"/>
+<line x1="91.58" y1="380.00" x2="91.58" y2="135.62" stroke="blue" stroke-width="2"/>
+<circle cx="91.58" cy="135.62" r="3" fill="blue"/>
+<line x1="123.16" y1="380.00" x2="123.16" y2="65.19" stroke="blue" stroke-width="2"/>
+<circle cx="123.16" cy="65.19" r="3" fill="blue"/>
+<line x1="154.74" y1="380.00" x2="154.74" y2="159.63" stroke="blue" stroke-width="2"/>
+<circle cx="154.74" cy="159.63" r="3" fill="blue"/>
+<line x1="186.32" y1="380.00" x2="186.32" y2="225.74" stroke="blue" stroke-width="2"/>
+<circle cx="186.32" cy="225.74" r="3" fill="blue"/>
+<line x1="217.89" y1="380.00" x2="217.89" y2="272.02" stroke="blue" stroke-width="2"/>
+<circle cx="217.89" cy="272.02" r="3" fill="blue"/>
+<line x1="249.47" y1="380.00" x2="249.47" y2="304.41" stroke="blue" stroke-width="2"/>
+<circle cx="249.47" cy="304.41" r="3" fill="blue"/>
+<line x1="281.05" y1="380.00" x2="281.05" y2="327.09" stroke="blue" stroke-width="2"/>
+<circle cx="281.05" cy="327.09" r="3" fill="blue"/>
+<line x1="312.63" y1="380.00" x2="312.63" y2="342.96" stroke="blue" stroke-width="2"/>
+<circle cx="312.63" cy="342.96" r="3" fill="blue"/>
+<line x1="344.21" y1="380.00" x2="344.21" y2="354.07" stroke="blue" stroke-width="2"/>
+<circle cx="344.21" cy="354.07" r="3" fill="blue"/>
+<line x1="375.79" y1="380.00" x2="375.79" y2="361.85" stroke="blue" stroke-width="2"/>
+<circle cx="375.79" cy="361.85" r="3" fill="blue"/>
+<line x1="407.37" y1="380.00" x2="407.37" y2="367.30" stroke="blue" stroke-width="2"/>
+<circle cx="407.37" cy="367.30" r="3" fill="blue"/>
+<line x1="438.95" y1="380.00" x2="438.95" y2="371.11" stroke="blue" stroke-width="2"/>
+<circle cx="438.95" cy="371.11" r="3" fill="blue"/>
+<line x1="470.53" y1="380.00" x2="470.53" y2="373.78" stroke="blue" stroke-width="2"/>
+<circle cx="470.53" cy="373.78" r="3" fill="blue"/>
+<line x1="502.11" y1="380.00" x2="502.11" y2="375.64" stroke="blue" stroke-width="2"/>
+<circle cx="502.11" cy="375.64" r="3" fill="blue"/>
+<line x1="533.68" y1="380.00" x2="533.68" y2="376.95" stroke="blue" stroke-width="2"/>
+<circle cx="533.68" cy="376.95" r="3" fill="blue"/>
+<line x1="565.26" y1="380.00" x2="565.26" y2="377.86" stroke="blue" stroke-width="2"/>
+<circle cx="565.26" cy="377.86" r="3" fill="blue"/>
+<line x1="596.84" y1="380.00" x2="596.84" y2="378.51" stroke="blue" stroke-width="2"/>
+<circle cx="596.84" cy="378.51" r="3" fill="blue"/>
+<line x1="628.42" y1="380.00" x2="628.42" y2="378.95" stroke="blue" stroke-width="2"/>
+<circle cx="628.42" cy="378.95" r="3" fill="blue"/>
+<line x1="660.00" y1="380.00" x2="660.00" y2="379.27" stroke="blue" stroke-width="2"/>
+<circle cx="660.00" cy="379.27" r="3" fill="blue"/>
+<circle cx="62.00" cy="236.25" r="3" fill="red"/>
+<circle cx="93.58" cy="135.62" r="3" fill="red"/>
+<circle cx="125.16" cy="65.19" r="3" fill="red"/>
+<circle cx="156.74" cy="159.63" r="3" fill="red"/>
+<circle cx="188.32" cy="225.74" r="3" fill="red"/>
+<circle cx="219.89" cy="272.02" r="3" fill="red"/>
+<circle cx="251.47" cy="304.41" r="3" fill="red"/>
+<circle cx="283.05" cy="327.09" r="3" fill="red"/>
+<circle cx="314.63" cy="342.96" r="3" fill="red"/>
+<circle cx="346.21" cy="354.07" r="3" fill="red"/>
+<circle cx="377.79" cy="361.85" r="3" fill="red"/>
+<circle cx="409.37" cy="367.30" r="3" fill="red"/>
+<circle cx="440.95" cy="371.11" r="3" fill="red"/>
+<circle cx="472.53" cy="373.78" r="3" fill="red"/>
+<circle cx="504.11" cy="375.64" r="3" fill="red"/>
+<circle cx="535.68" cy="376.95" r="3" fill="red"/>
+<circle cx="567.26" cy="377.86" r="3" fill="red"/>
+<circle cx="598.84" cy="378.51" r="3" fill="red"/>
+<circle cx="630.42" cy="378.95" r="3" fill="red"/>
+<circle cx="662.00" cy="379.27" r="3" fill="red"/>
+<text x="60" y="410" font-family="arial" font-size="12">n = 0</text>
+<text x="600" y="410" font-family="arial" font-size="12">n = 19</text>
+</svg>
