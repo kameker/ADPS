@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+#include "lab3.h"
 #include "plot.h"
 
 void draw_series_graph(const char *file_name, const char *title,
@@ -39,7 +40,7 @@ void draw_series_graph(const char *file_name, const char *title,
 
     file = fopen(file_name, "w");
     if (file == NULL) {
-        printf("не удалось создать график %s\n", file_name);
+        console_printf("не удалось создать график %s\n", file_name);
         return;
     }
 
@@ -85,5 +86,5 @@ void draw_series_graph(const char *file_name, const char *title,
     fprintf(file, "</svg>\n");
     fclose(file);
 
-    printf("график сохранён в %s\n", file_name);
+    console_printf("график сохранён в %s\n", file_name);
 }

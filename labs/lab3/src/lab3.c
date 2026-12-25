@@ -220,8 +220,8 @@ static void part_a(void)
     reconstruct_function(test_signal, 16.0, time, restored, count, 2.0);
     error = calculate_rmse(original, restored, 20, count - 20);
 
-    printf("частота дискретизации 16 гц меньше требуемых 24 гц\n");
-    printf("компонента 12 гц выглядит как 4 гц, ошибка %.4f\n", error);
+    console_printf("частота дискретизации 16 гц меньше требуемых 24 гц\n");
+    console_printf("компонента 12 гц выглядит как 4 гц, ошибка %.4f\n", error);
     draw_series_graph("res_lab3/a_aliasing.svg",
                       "наложение спектров при 16 гц",
                       time, original, restored, count);
@@ -239,8 +239,8 @@ static void part_b(void)
     double limit = find_band_limit(frequency, power, spectrum_count);
     double recommended = ceil(2.4 * limit);
 
-    printf("граница спектра по 99 процентам энергии %.1f гц\n", limit);
-    printf("подходящая частота дискретизации %.0f гц\n", recommended);
+    console_printf("граница спектра по 99 процентам энергии %.1f гц\n", limit);
+    console_printf("подходящая частота дискретизации %.0f гц\n", recommended);
     draw_series_graph("res_lab3/b_spectrum.svg", "спектр тестового сигнала",
                       frequency, power, NULL, spectrum_count);
 }
@@ -258,7 +258,7 @@ static void part_c(void)
         double error;
         reconstruct_function(test_signal, rates[i], time, restored, count, 2.0);
         error = calculate_rmse(original, restored, 20, count - 20);
-        printf("при %.0f гц ошибка восстановления %.4f\n", rates[i], error);
+        console_printf("при %.0f гц ошибка восстановления %.4f\n", rates[i], error);
     }
 
     reconstruct_function(test_signal, 50.0, time, restored, count, 2.0);
@@ -278,7 +278,7 @@ static void draw_wave(signal_function signal, const char *file_name,
 
     reconstruct_function(signal, 40.0, time, restored, count, 1.0);
     error = calculate_rmse(original, restored, 40, count - 40);
-    printf("%s, ошибка при 40 гц %.4f\n", name, error);
+    console_printf("%s, ошибка при 40 гц %.4f\n", name, error);
     draw_series_graph(file_name, title, time, original, restored, count);
 }
 
@@ -290,7 +290,7 @@ static void part_d(void)
               "восстановление прямоугольного сигнала", "прямоугольный сигнал");
     draw_wave(saw_signal, "res_lab3/d_saw.svg",
               "восстановление пилообразного сигнала", "пилообразный сигнал");
-    printf("скачки восстанавливаются неточно, потому что их спектр не ограничен\n");
+    console_printf("скачки восстанавливаются неточно, потому что их спектр не ограничен\n");
 }
 
 static void part_e(void)
@@ -313,7 +313,7 @@ static void part_e(void)
     double ratio_25;
 
     if (count == 0) {
-        printf("не удалось открыть data/a01_10s.dat\n");
+        console_printf("не удалось открыть data/a01_10s.dat\n");
         return;
     }
 
@@ -325,22 +325,22 @@ static void part_e(void)
     reconstruct_samples(samples_50, count_50, 50.0, time, restored_50, count);
     reconstruct_samples(samples_25, count_25, 25.0, time, restored_25, count);
 
-    printf("запись a01: прочитано %d отсчетов, частота 100 гц\n", count);
-    printf("ошибка после снижения до 50 гц %.4f мв\n",
+    console_printf("запись a01: прочитано %d отсчетов, частота 100 гц\n", count);
+    console_printf("ошибка после снижения до 50 гц %.4f мв\n",
            calculate_rmse(ecg, restored_50, 50, count - 50));
-    printf("ошибка после снижения до 25 гц %.4f мв\n",
+    console_printf("ошибка после снижения до 25 гц %.4f мв\n",
            calculate_rmse(ecg, restored_25, 50, count - 50));
 
     ratio_100 = near_nyquist_ratio(ecg, count, 100.0);
     ratio_50 = near_nyquist_ratio(samples_50, count_50, 50.0);
     ratio_25 = near_nyquist_ratio(samples_25, count_25, 25.0);
-    printf("риск при 100 гц %s, энергия у найквиста %.1f процента\n",
+    console_printf("риск при 100 гц %s, энергия у найквиста %.1f процента\n",
            risk_name(ratio_100), ratio_100 * 100.0);
-    printf("риск при 50 гц %s, энергия у найквиста %.1f процента\n",
+    console_printf("риск при 50 гц %s, энергия у найквиста %.1f процента\n",
            risk_name(ratio_50), ratio_50 * 100.0);
-    printf("риск при 25 гц %s, энергия у найквиста %.1f процента\n",
+    console_printf("риск при 25 гц %s, энергия у найквиста %.1f процента\n",
            risk_name(ratio_25), ratio_25 * 100.0);
-    printf("по готовым отсчетам нельзя строго доказать отсутствие наложения спектров\n");
+    console_printf("по готовым отсчетам нельзя строго доказать отсутствие наложения спектров\n");
 
     draw_series_graph("res_lab3/ecg_reconstruction_25hz.svg",
                       "экг и восстановление после 25 гц",
